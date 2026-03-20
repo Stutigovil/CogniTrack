@@ -1,0 +1,29 @@
+{
+  "feature_columns": [
+    "ear",
+    "blink_count",
+    "blink_rate_per_min",
+    "eye_closure_duration_sec",
+    "gaze_horizontal",
+    "gaze_vertical",
+    "pupil_size",
+    "fixation_stability"
+  ],
+  "scaled_columns": [
+    "scaled_ear",
+    "scaled_blink_count",
+    "scaled_blink_rate_per_min",
+    "scaled_eye_closure_duration_sec",
+    "scaled_gaze_horizontal",
+    "scaled_gaze_vertical",
+    "scaled_pupil_size",
+    "scaled_fixation_stability"
+  ],
+  "label_mapping": {
+    "0": "Low",
+    "1": "Medium",
+    "2": "High"
+  },
+  "test_size": 0.2,
+  "random_state": 42
+}

@@ -1,0 +1,31 @@
+{
+  "samples": 2400,
+  "features": [
+    "ear",
+    "blink_count",
+    "blink_rate_per_min",
+    "eye_closure_duration_sec",
+    "gaze_horizontal",
+    "gaze_vertical",
+    "pupil_size",
+    "fixation_stability"
+  ],
+  "pca_explained_variance_ratio": [
+    0.28706697218033755,
+    0.2169469193781248
+  ],
+  "top_feature_importance": [
+    {
+      "feature": "ear",
+      "importance": 0.2870483868838434
+    },
+    {
+      "feature": "blink_rate_per_min",
+      "importance": 0.27708443137449446
+    },
+    {
+      "feature": "fixation_stability",
+      "importance": 0.19820496776615118
+    }
+  ]
+}

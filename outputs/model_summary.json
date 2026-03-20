@@ -1,0 +1,37 @@
+{
+  "best_model": "LogisticRegression",
+  "all_models_ranked": [
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.9729166666666667,
+      "precision": 0.9729320972384088,
+      "recall": 0.9729166666666667,
+      "f1_score": 0.9728420781885151,
+      "rmse": 0.16457014715109583,
+      "mae": 0.027083333333333334,
+      "r2_score": 0.9596231493943472
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.95625,
+      "precision": 0.9565595885093167,
+      "recall": 0.95625,
+      "f1_score": 0.9563492968545281,
+      "rmse": 0.2091650066335189,
+      "mae": 0.04375,
+      "r2_score": 0.9347758567139456
+    },
+    {
+      "model": "RandomForest",
+      "accuracy": 0.95,
+      "precision": 0.9504589238390113,
+      "recall": 0.95,
+      "f1_score": 0.9501505798442571,
+      "rmse": 0.22360679774997896,
+      "mae": 0.05,
+      "r2_score": 0.925458121958795
+    }
+  ],
+  "model_path": "C:\\Users\\Stuti\\Desktop\\Projects\\Eye_data_detetction\\project\\models\\fatigue_model.pkl",
+  "predictions_path": "C:\\Users\\Stuti\\Desktop\\Projects\\Eye_data_detetction\\project\\outputs\\predictions.csv"
+}
